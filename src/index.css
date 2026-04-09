@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: oklch(0.9791 0 0);
+  --foreground: oklch(0.1367 0 0);
+  --card: oklch(1.0000 0 0);
+  --card-foreground: oklch(0.1367 0 0);
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.1367 0 0);
+  --primary: oklch(0.6483 0.2810 259.2935);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.5995 0.2498 260.0311);
+  --secondary-foreground: oklch(1.0000 0 0);
+  --muted: oklch(0.9700 0 0);
+  --muted-foreground: oklch(0.5560 0 0);
+  --accent: oklch(0.6887 0.2078 260.9633);
+  --accent-foreground: oklch(1.0000 0 0);
+  --destructive: oklch(0.6280 0.1942 15.1065);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.9200 0 0);
+  --input: oklch(0.9591 0 0);
+  --ring: oklch(0.6483 0.2810 259.2935);
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
